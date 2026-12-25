@@ -92,9 +92,19 @@
   <section id="contact" class="contact guide">
     <h2>문의하기</h2>
     <p>기기 모델, OS 버전, 미니어리 버전, 문제가 생기기 직전의 동작을 적어 주세요. 오류 화면을 첨부하면 확인에 도움이 돼요. 화면을 보내기 전 개인 기록은 가려 주세요.</p>
-    <a class="action" href="mailto:soyeong.k@icloud.com?subject=Miniary%20Support">미니어리 지원에 이메일 보내기</a>
+    <a id="support-email" class="action" href="mailto:soyeong.k@icloud.com?subject=%5B%EB%AF%B8%EB%8B%88%EC%96%B4%EB%A6%AC%5D%20%EB%AC%B8%EC%9D%98&amp;body=%0D%0A%0D%0A%E2%80%94%0D%0A%EB%AF%B8%EB%8B%88%EC%96%B4%EB%A6%AC%20%EC%95%B1%20%EB%B2%84%EC%A0%84%3A%20%28MY%20%E2%86%92%20%EC%95%B1%20%EC%A0%95%EB%B3%B4%EC%97%90%EC%84%9C%20%ED%99%95%EC%9D%B8%29%0D%0A">미니어리 지원에 이메일 보내기</a>
   </section>
 </main>
 <footer class="wrap foot"><a href="/minipie/privacy.html">개인정보 처리방침</a><a href="#title">맨 위로</a></footer>
+<script>
+  const appVersion = new URLSearchParams(window.location.search).get('appVersion');
+  if (appVersion && /^\d{1,6}(?:\.\d{1,6}){0,2}$/.test(appVersion)) {
+    const supportEmail = document.getElementById('support-email');
+    const draft = new URL(supportEmail.href);
+    draft.search = 'subject=' + encodeURIComponent(`[미니어리] 문의 (v${appVersion})`)
+      + '&body=' + encodeURIComponent(`\r\n\r\n—\r\n미니어리 앱 버전: ${appVersion}\r\n`);
+    supportEmail.href = draft.href;
+  }
+</script>
 </body>
 </html>
