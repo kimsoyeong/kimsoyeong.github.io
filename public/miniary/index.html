@@ -1,17 +1,100 @@
 <!doctype html>
 <html lang="ko">
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>미니어리 지원</title>
-<style>body{margin:48px auto;padding:0 22px;max-width:650px;background:#faf7f0;color:#302d29;font:17px/1.7 system-ui,sans-serif}h1,h2{line-height:1.3}h2{margin-top:1.6em}a{color:#6d5132}</style>
-<h1>미니어리 지원</h1>
-<p>미니어리는 달력과 파이차트에 하루를 기록하고 사진과 스티커로 꾸미는 iPhone과 iPad용 다이어리예요.</p>
-<h2>하루 일정 만들기</h2>
-<p>달력에서 날짜를 누른 뒤 오른쪽 위 연필로 편집을 시작해요. 파이차트에서 시간 구간을 끌어 일정을 만들 수 있어요.</p>
-<h2>기록 백업과 복원</h2>
-<p>MY의 데이터 백업 / 복원에서 .minipie 파일을 만들어요. 미니어리 Pro에서는 백업 파일을 선택하고 교체할 기록을 확인한 뒤 복원할 수 있어요.</p>
-<h2>Pro 구매 복원</h2>
-<p>기존에 구매한 Apple 계정으로 MY의 미니어리 Pro 화면을 열고 ‘구매 복원’을 눌러요.</p>
-<h2>문의</h2>
-<p>앱 버전, iOS 버전과 문제가 발생한 화면을 알려주세요. <a href="mailto:soyeong.k@icloud.com?subject=Miniary">이메일 문의</a></p>
-<p><a href="/minipie/privacy.html">개인정보 처리방침</a></p>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="미니어리의 달력, 일정, 다꾸, 백업과 Pro 구매 복원을 실제 앱 화면으로 따라 해 보세요.">
+<title>미니어리 사용 안내</title>
+<link rel="stylesheet" href="help.css">
+</head>
+<body>
+<header class="top"><div class="wrap top-inner"><a class="brand" href="./">미니어리</a><a href="#contact">문의하기</a></div></header>
+<main class="wrap">
+  <section class="intro" aria-labelledby="title">
+    <h1 id="title">미니어리 사용 안내</h1>
+    <p>달력에 사진을 붙이는 법부터 새 기기에 기록을 옮기는 법까지, 실제 앱 화면을 보면서 따라 해 보세요.</p>
+    <nav aria-label="안내 바로가기">
+      <a href="#start">달력과 일정</a>
+      <a href="#decorate">사진과 꾸미기</a>
+      <a href="#blocks">기록 블록</a>
+      <a href="#backup">백업과 구매 복원</a>
+      <a href="#troubleshooting">문제 해결</a>
+    </nav>
+    <p class="note">일부 기능은 1.1.0부터 제공돼요. 화면과 기능이 다르면 MY의 앱 정보에서 버전을 확인해 주세요.</p>
+  </section>
+  <section id="start" class="guide">
+    <h2>달력과 일정</h2>
+    <div class="guides">
+      <article class="card">
+        <h3>달력에서 하루 열기</h3>
+        <ol><li>달력에서 원하는 날짜를 눌러 데일리를 열어요.</li><li>오늘로 바로 가려면 달력 왼쪽 위의 파이 모양 버튼을 눌러요.</li><li>오른쪽 위 연필을 눌러 편집하고, 디스크 버튼으로 저장해요.</li></ol>
+        <figure><a href="screens/calendar.webp"><img src="screens/calendar.webp" width="650" height="1413" loading="lazy" alt="날짜마다 대표 사진과 기록 표시가 붙은 미니어리의 12월 달력"></a><figcaption>날짜를 누르면 데일리가 열려요.</figcaption></figure>
+      </article>
+      <article class="card">
+        <h3>파이차트에 일정 넣기</h3>
+        <ol><li>데일리에서 편집을 시작한 뒤 원형 차트의 시작 시각부터 종료 시각까지 끌어요.</li><li>이미 만든 일정은 해당 조각을 눌러 제목, 시간, 색과 패턴을 바꿔요.</li><li><strong>적용</strong>을 누른 뒤 상단 저장 버튼을 눌러요.</li></ol>
+        <figure><a href="screens/slice.webp"><img src="screens/slice.webp" width="650" height="1413" loading="lazy" alt="시작과 종료 시간, 배경색, 배경 패턴을 고르는 파이 조각 편집 화면"></a><figcaption>파이 조각 편집</figcaption></figure>
+      </article>
+      <article class="card">
+        <h3>타임테이블 일정 편집</h3>
+        <ol><li>편집 중 <strong>+</strong>에서 타임라인 블록을 선택해요. 타임라인은 Pro에서 사용할 수 있어요.</li><li>시간축의 빈 시간이나 기존 일정을 눌러요.</li><li>제목, 시각, 메모, 형광펜, 시간축 위치를 바꾸고 우측 상단 확인 버튼을 눌러요.</li></ol>
+        <figure><a href="screens/timeline.webp"><img src="screens/timeline.webp" width="650" height="1413" loading="lazy" alt="타임테이블에서 제목, 시각, 메모, 형광펜, 시간축 좌우 위치를 편집하는 화면"></a><figcaption>타임테이블 일정 편집</figcaption></figure>
+      </article>
+    </div>
+  </section>
+  <section id="decorate" class="guide">
+    <h2>사진과 꾸미기</h2>
+    <div class="guides">
+      <article class="card">
+        <h3>달력 날짜에 대표 사진 붙이기</h3>
+        <ol><li>달력 오른쪽 위 연필을 누르고 편집 도구에서 <strong>날짜별 대표 사진</strong>을 선택해요.</li><li>사진을 넣을 날짜를 누른 뒤 데일리의 사진이나 사진 보관함에서 골라요.</li><li><strong>반영</strong>을 누르고 달력 편집을 저장해요.</li></ol>
+        <figure><a href="screens/cover-picker.webp"><img src="screens/cover-picker.webp" width="650" height="1413" loading="lazy" alt="데일리 사진이나 사진 보관함에서 달력 대표 사진을 고르는 화면"></a><figcaption>달력의 대표 사진 선택 화면</figcaption></figure>
+      </article>
+      <article class="card">
+        <h3>아이콘과 사진 스티커 붙이기</h3>
+        <ol><li>편집 도구에서 아이콘 또는 사진 버튼을 눌러요. 사진에서 떼어낸 피사체를 복사해 두었다면 사진 꾸미기의 붙여넣기로 추가할 수 있어요.</li><li>아이콘은 아래쪽 카테고리를 누르거나 목록을 스크롤하며 골라요.</li><li>붙인 요소를 터치해 선택하고, 끌어서 옮기거나 크기와 각도를 조절해요.</li></ol>
+        <figure><a href="screens/stickers.webp"><img src="screens/stickers.webp" width="650" height="1413" loading="lazy" alt="펜선, 채움, 선 색상, 칼선과 카테고리가 표시된 아이콘 스티커 선택 화면"></a><figcaption>스티커의 펜선·채움과 칼선을 선택할 수 있어요.</figcaption></figure>
+      </article>
+      <article class="card">
+        <h3>마스킹테이프 붙이기</h3>
+        <ol><li>달력이나 데일리의 편집 도구에서 테이프 아이콘을 눌러요.</li><li>패턴을 고르고, 필요하면 테이프에 넣을 문구를 적은 뒤 확인 버튼을 눌러요.</li><li>페이지에서 시작점부터 끝점까지 끌면 그 길이와 각도로 붙어요. 저장을 눌러 마무리해요.</li></ol>
+        <figure><a href="screens/tape.webp"><img src="screens/tape.webp" width="650" height="1413" loading="lazy" alt="타임테이블 왼쪽에 분홍 모눈 마스킹테이프가 붙은 미니어리 데일리 화면"></a><figcaption>메모 아래에 붙인 분홍 모눈 테이프</figcaption></figure>
+      </article>
+    </div>
+  </section>
+  <section id="blocks" class="guide">
+    <h2>기록 블록</h2>
+    <article class="card wide">
+      <div><h3>필요한 블록만 골라 채우기</h3>
+      <ol><li>데일리 편집에서 왼쪽 아래 <strong>+</strong>를 눌러요.</li><li>한 줄 메모, 체크리스트, 사진, 표, 기분, 걸음수, 루틴 등을 골라 추가해요.</li><li>블록을 길게 눌러 옮기고, 오른쪽 아래 손잡이를 끌어 크기를 바꿔요.</li></ol>
+      <p class="note">표는 셀에 바로 입력하고, 표 아래 격자 아이콘에서 첫 행과 첫 열을 각각 헤더로 지정할 수 있어요.</p></div>
+      <figure><a href="screens/blocks.webp"><img src="screens/blocks.webp" width="650" height="1413" loading="lazy" alt="파이차트와 타임라인, 날씨, 한 줄 메모, 기분, 걸음수 등이 나오는 블록 추가 화면"></a><figcaption>블록 추가 화면</figcaption></figure>
+    </article>
+  </section>
+  <section id="backup" class="guide">
+    <h2>백업과 구매 복원</h2>
+    <article class="card wide">
+      <div><h3>새 기기로 기록 옮기기</h3>
+      <ol><li>기존 기기에서 톱니바퀴를 눌러 <strong>MY → 백업 / 복원 → 백업하기</strong>를 열어요.</li><li>만든 <code>.minipie</code> 파일을 새 기기에서 열 수 있는 위치에 저장해요.</li><li>새 기기의 미니어리 Pro에서 <strong>백업 파일 선택</strong>을 눌러요. 백업 날짜와 내역을 확인한 뒤 교체할 기록을 선택해요.</li></ol>
+      <p class="note">전체 교체를 선택하면 새 기기에 있던 기록이 바뀌어요. 그 기록도 보관하려면 먼저 따로 백업해 주세요.</p>
+      <h3>이미 구매한 Pro 다시 사용하기</h3>
+      <p>구매 또는 코드 등록에 쓴 Apple 계정으로 로그인한 뒤 <strong>MY → 미니어리 Pro → 구매 복원</strong>을 눌러요. TestFlight에서 한 테스트 구매는 App Store 구매와 별도로 처리돼요.</p></div>
+      <figure><a href="screens/backup.webp"><img src="screens/backup.webp" width="650" height="1413" loading="lazy" alt="백업하기 및 백업 파일 선택 버튼이 보이는 데이터 백업과 복원 화면"></a><figcaption>백업 파일 만들기와 불러오기</figcaption></figure>
+    </article>
+  </section>
+  <section id="troubleshooting" class="guide">
+    <h2>자주 묻는 질문</h2>
+    <details><summary>사진 보관함에서 원하는 사진이 안 보여요.</summary><p>시스템 사진 선택기에서 해당 사진을 고를 수 있는지 확인해 주세요. 사진 접근이 제한돼 있다면 iPhone 또는 iPad 설정에서 미니어리의 사진 접근 범위를 확인해 보세요.</p></details>
+    <details><summary>날씨에 ‘정보 없음’이 표시돼요.</summary><p>날씨 블록은 현재 위치를 사용해요. 기기 설정에서 위치 서비스와 미니어리의 위치 접근이 켜져 있는지, 네트워크에 연결돼 있는지 확인해 주세요.</p></details>
+    <details><summary>걸음수가 비어 있어요.</summary><p>건강 앱에서 해당 날짜에 걸음수가 기록됐는지 확인하고, 건강 앱의 앱 접근 설정에서 미니어리에 걸음수 읽기 권한을 허용해 주세요.</p></details>
+    <details><summary>구매 복원에서 내역이 없다고 나와요.</summary><p>구매에 사용한 Apple 계정인지, 설치한 앱이 App Store 버전인지 TestFlight 버전인지 확인해 주세요. 같은 계정과 버전에서도 계속 실패하면 앱 버전과 오류 화면을 보내 주세요.</p></details>
+  </section>
+  <section id="contact" class="contact guide">
+    <h2>문의하기</h2>
+    <p>기기 모델, OS 버전, 미니어리 버전, 문제가 생기기 직전의 동작을 적어 주세요. 오류 화면을 첨부하면 확인에 도움이 돼요. 화면을 보내기 전 개인 기록은 가려 주세요.</p>
+    <a class="action" href="mailto:soyeong.k@icloud.com?subject=Miniary%20Support">미니어리 지원에 이메일 보내기</a>
+  </section>
+</main>
+<footer class="wrap foot"><a href="/minipie/privacy.html">개인정보 처리방침</a><a href="#title">맨 위로</a></footer>
+</body>
 </html>
